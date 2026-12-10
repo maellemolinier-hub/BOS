@@ -14,3 +14,4 @@
 - 25/11 : CGV V3 créées (adresse, TVA 293 B, Pack = site + domaine). Scénario CAPIA corrigé : recherche contact par tél/e-mail, note HubSpot à chaque appel, affaire pipeline (rdv/devis/commande), textes Pack sans SEO, lien CGV V3.
 - 28/11 : import HubSpot via Make (scénario 8860546) : 863 contacts uniques.
 - 28/11 : complément de 188 prospects 06 importé (lecture tronquée à 400 lignes corrigée). HubSpot = 1 051 contacts. Brevo entièrement exporté (466 = 464 + 1 test + compte perso).
+- 10/12 : audit. HubSpot 1 061 contacts, 1 affaire (Capia resto 2 990 €, RDV). CAPIA→HubSpot modifié le 08/12 mais inactif + invalide. Scénario Sirene→Brevo réactivé (prochain run 15/12). Fuseau/devise HubSpot toujours US/USD. Aucune prospection depuis le 14/11.
