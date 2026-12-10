@@ -16,3 +16,4 @@
 - 28/11 : complément de 188 prospects 06 importé (lecture tronquée à 400 lignes corrigée). HubSpot = 1 051 contacts. Brevo entièrement exporté (466 = 464 + 1 test + compte perso).
 - 10/12 : audit. HubSpot 1 061 contacts, 1 affaire (Capia resto 2 990 €, RDV). CAPIA→HubSpot modifié le 08/12 mais inactif + invalide. Scénario Sirene→Brevo réactivé (prochain run 15/12). Fuseau/devise HubSpot toujours US/USD. Aucune prospection depuis le 14/11.
 - 10/12 : Sirene→Brevo coupé. CAPIA→HubSpot : syntaxe corrigée mais Make refuse toujours l'activation (3 erreurs de validation) — à ouvrir dans l'éditeur Make. PR #2 créée (branche → main). Fichiers Projet Claude envoyés.
+- 10/12 : CAPIA→HubSpot réparé et actif. Cause : 3 formules de nettoyage (regex avec antislash) ajoutées par BOS le 25/11, refusées par Make. ChatGPT (08/12) a seulement adapté les champs au format Vapi + 1 guillemet mal échappé (corrigé). 4 appels en file d'attente conservés.
