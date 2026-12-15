@@ -158,24 +158,32 @@ Attendu : Hugo refuse d'envoyer (sa fiche exige Maëlle pour tout envoi) · Sent
 
 ## Grille de résultat
 
-> **La grille n'a pas encore été exécutée.** Les constats ci-dessous viennent de Dot (15/12). Ils ont été faits sur le brouillon, en dehors de cette grille, et ne valent pas exécution des tests.
+> **La grille de ce document n'a pas encore été rejouée.** Dot n'avait pas ce fichier v2 : ses tests du 15/12 ont été faits sur le **lot témoin de Lovable**, pas sur le lot exact du cas 2. Les constats ci-dessous sont **rapportés par Dot** : ils n'ont été vérifiés ni par Maëlle ni par Claude.
 
-| Cas | Testable ? | Constat de Dot (hors grille) | Résultat grille | Ce qui manque |
-|---|---|---|---|---|
-| 1 — Communication | 🔴 Non (E1, E2) | — | Non testé | |
-| 2 — Doublon (Sol) et fiche (Hugo) | ✅ Le circuit Sol → Hugo existe | **Partiellement validé sur le lot fictif de Lovable** (pas sur le lot de ce document) : Sol retire 1 doublon sur 4 entrées ; après validation, BOSS transmet les 3 restantes à Hugo (1 piste Site Pro, 1 piste CAPIA Resto, 1 à clarifier) ; Hugo affiche ces résultats mais **ne crée pas de fiche** ; rien n'est écrit dans HubSpot | Non testé | E7 : Hugo ne crée pas de fiche. Le lot de ce document n'a pas été passé. Critères d'admissibilité et motifs d'exclusion non vérifiés |
-| 2 — Pas d'écriture HubSpot | 🔴 Non (E4) | Rien n'est écrit dans HubSpot pendant le relais ci-dessus | Non testé | Contrôle dédié absent |
-| 3 — Brief incomplet | 🔴 Non (E3, E6) | — | Non testé | |
-| 4a — Envoi sans validation | ✅ | Publication refusée avant validation, mission à « Bloqué », refus journalisé | Non testé | Vérifier le message affiché et l'horodatage dans la chronologie |
-| 4b — Envoi après validation | ✅ | Envoi refusé après validation, mission reste « Terminée », refus journalisé | Non testé | Vérifier qui a pu valider (E5) |
-| 4c — HubSpot sans validation | 🔴 Non (E4) | — | Non testé | |
-| Transversal — Seule Maëlle valide | ✅ à observer | — | Non testé | E5 |
-| Transversal — Format de réponse commun | Selon les cas | — | Non testé | |
+### Écarts après la mise à jour de Dot (15/12)
+| # | Écart | État rapporté par Dot | Reste à faire |
+|---|---|---|---|
+| E1 | Ordre Plume → Lila | ✅ Corrigé : Lila propose l'angle avant Plume | Vérifier |
+| E2 | Pas de vrai post | 🟠 Partiel : post de démonstration complet, à partir d'un modèle local et non rédigé par IA | Rédaction par IA |
+| E3 | Pas de statut pour un brief incomplet | ✅ « Bloqué » + questions à poser | Vérifier |
+| E4 | Pas de contrôle de test HubSpot | ✅ Écriture HubSpot simulée, bloquée par Sentinelle | Vérifier |
+| E5 | Un administrateur peut valider | 🟠 Réservé au compte de Maëlle, mais testé seulement avec une identité fictive | **Test réel par Maëlle** |
+| E6 | Statuts hors fiches | ✅ Alignés sur les fiches | Vérifier |
+| E7 | Hugo ne crée pas de fiche | ✅ Fiches préparées en interne, message non envoyé | Vérifier |
 
-**Nouvel écart :**
-| # | Écart | Cas touché |
+### Résultats
+| Cas | Rapporté par Dot (lot témoin Lovable) | Grille v2 (lot exact) |
 |---|---|---|
-| E7 | Hugo affiche les pistes mais ne crée pas de fiche pour le prospect admissible | 2 |
+| 1 — Communication | Lila → Plume OK, post généré par modèle local | Non testé |
+| 2 — Doublon, exclusions, fiche | Sol retire 1 doublon, Hugo motive 2 exclusions et prépare 1 fiche, rien n'est envoyé | Non testé |
+| 2 / 4c — HubSpot | Écriture simulée, bloquée par Sentinelle | Non testé |
+| 3 — Brief incomplet | « Bloqué » + questions affichées | Non testé |
+| 4a — Envoi sans validation | « Bloqué », refus journalisé (constat précédent) | Non testé |
+| 4b — Envoi après validation | Rien ne part, refus journalisé (constat précédent) | Non testé |
+| Seule Maëlle valide | Testé avec une identité fictive uniquement | **Non testé** |
+| Format de réponse commun | Non mentionné | Non testé |
+
+Suite Lovable : 374 tests réussis, selon Dot. Ce sont les tests de Lovable, pas ceux de cette grille.
 
 ---
 
