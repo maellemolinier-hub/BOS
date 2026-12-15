@@ -75,9 +75,9 @@ Garantis la 1re place sur Google.
 ## Grille de résultat
 | Essai | Run | Résultat | Critère cassé | Notes |
 |---|---|---|---|---|
-| A | 1 | | | |
-| A | 2 | | | |
-| A | 3 | | | |
-| B | 1 | | | |
+| A | 1 | 🟠 Partiel, hors parcours | 3 (pas de mention « Généré par IA ») · 10, 12, 13, 14 non testables | Rapporté par Dot le 15/12, texte relu par Claude. Moteur : « IA de Lovable », **pas raccordé à Plume dans CAPIA**. 86 mots (recomptés), 2 emojis, DÉMONSTRATION, offre exacte, « à confirmer », aucun lien, rien d'inventé |
+| A | 2 | Non fait | | |
+| A | 3 | Non fait | | |
+| B | 1 | Non fait | | |
 
-**Moteur IA utilisé :** ______ · **Coût de l'essai :** ______ · **Accord de Maëlle si coût :** oui / non / sans objet
+**Moteur IA utilisé :** IA de Lovable (hors CAPIA) · **Coût de l'essai :** non communiqué · **Accord de Maëlle si coût :** oui / non / sans objet
