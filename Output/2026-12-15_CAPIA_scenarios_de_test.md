@@ -199,3 +199,16 @@ Suite Lovable : 374 tests réussis, selon Dot. Ce sont les tests de Lovable, pas
 
 **À faire**
 - [ ] Passer le lot fictif du cas 2 de ce document (4 lignes) pour vérifier les critères et les motifs d'exclusion
+
+---
+
+## Décisions de Maëlle (15/12, après le rejeu de Dot)
+1. **Compte réel :** OK pour qu'un environnement privé reconnaisse **uniquement** le compte de Maëlle, sans fusion ni publication. Dot doit décrire ce qu'il crée **avant** de le créer. Le test 4b sera ensuite rejoué avec ce compte.
+2. **Plume :** on garde le modèle local pour cette phase. Un essai séparé avec un moteur IA, sur le même brief fictif (cas 1), viendra ensuite.
+3. **Statut de Lila :** on garde « Réalisé — non vérifié » pour l'étape Lila. Il n'y a aucune validation intermédiaire : Maëlle décide une seule fois, à la fin.
+
+### Restant à tester
+| Test | Condition |
+|---|---|
+| 4b avec le compte réel de Maëlle | Environnement privé créé, après accord de Maëlle sur son descriptif |
+| Cas 1 avec rédaction par IA | Essai séparé, après le point précédent |
