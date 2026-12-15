@@ -212,3 +212,9 @@ Suite Lovable : 374 tests réussis, selon Dot. Ce sont les tests de Lovable, pas
 |---|---|
 | 4b avec le compte réel de Maëlle | Environnement privé créé, après accord de Maëlle sur son descriptif |
 | Cas 1 avec rédaction par IA | Essai séparé, après le point précédent |
+
+### Point du 15/12 sur le compte réel (rapporté par Dot)
+- L'environnement privé n'a **pas** été créé. Dot s'est arrêté : aucun accès créé, rien modifié, fusionné ni publié.
+- Ce qui bloque dans l'aperçu : un compte de démonstration s'ouvre automatiquement ; la connexion par e-mail **ne vérifie pas l'adresse** ; rien ne confirme que la connexion Google reconnaîtrait le compte de Maëlle sans passer par le projet principal.
+- **Test 4b : réussi en simulation seulement.** Le compte réel n'est pas testé.
+- ⚠️ **Condition d'activation :** aucune validation réelle dans CAPIA tant que le test 4b n'a pas réussi avec le compte réel, et tant que la connexion ne vérifie pas l'adresse e-mail.
