@@ -248,3 +248,22 @@ Suite Lovable : 374 tests réussis, selon Dot. Ce sont les tests de Lovable, pas
 - [ ] Connexion qui **vérifie l'adresse e-mail** (pas de compte de démonstration automatique)
 - [ ] Moteur IA raccordé à Plume, puis le cas 1 et l'essai B rejoués **dans l'application**
 - [ ] Missions stockées ailleurs que dans le navigateur (limite signalée par Dot)
+
+---
+
+## Point raccordement de Plume (rapporté par Dot, 15/12)
+| Élément | Niveau | État |
+|---|---|---|
+| Raccordement du moteur IA à Plume | Application (brouillon privé) | Code écrit ; **14 nouveaux tests réussis avec un moteur simulé** |
+| Génération réelle dans CAPIA (cas 1 + essai B) | Application | ⚪ **Non lancée** : l'aperçu affiche l'ancienne version, et il faut une connexion qui vérifie l'e-mail pour autoriser les essais |
+| Mise en service | — | ❌ Non |
+
+**Coûts Lovable :**
+| Poste | Crédits |
+|---|---|
+| Essai de rédaction IA (hors CAPIA) | 4 |
+| Raccordement de Plume | 10,7 (**0,7 de plus que le haut de la fourchette annoncée** ; Lovable ne permet pas d'imposer un plafond) |
+| **Total à date** | **14,7** |
+| Estimation des 2 générations, une fois l'accès prêt | 0,01 crédit IA (hors travail sur la connexion) |
+
+**Nouveau bloquant :** la connexion qui vérifie l'e-mail conditionne désormais le cas 1 IA, l'essai B et le test 4b. Son coût n'est pas encore estimé.
