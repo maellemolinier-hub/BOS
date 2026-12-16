@@ -301,3 +301,5 @@ Inconnue : comment la page du brouillon lit ses deux réglages. Les « Secrets �
 **16/12, 10 h 07 —** Dot propose une passe ciblée sur le brouillon pour débloquer 4b : 4 à 8 crédits (estimation). **Maëlle accepte, plafond 8 crédits.** Accord transmis dans Notion, avec le même périmètre (brouillon seul, Secrets laissés en place). 4b reste BLOQUÉ jusqu'aux preuves de Dot.
 
 **16/12, 10 h 42 —** Lovable ne permet pas de bloquer la dépense à 8 crédits (première alerte à 20). Maëlle choisit l'option A : elle accepte un dépassement possible, pour **une seule passe** ciblée (diagnostic de présence des réglages + correction si besoin). Une deuxième passe redemanderait son accord. Transmis à Dot dans Notion.
+
+**16/12, 10 h 55 — Résultat de la passe unique (Dot) :** 3,2 crédits Lovable. Les deux réglages sont bien vus par le serveur (oui/oui). La page affiche maintenant « Recevoir mon lien de connexion » au lieu de « Accès non activé ». Aucun fichier modifié ; brouillon d3ada48 et projet principal inchangés ; aucun lien envoyé. **Coût cumulé Lovable : 25,9 crédits.** 4b : en attente du test réel de Maëlle (lien reçu, connexion, refus une fois déconnectée).
