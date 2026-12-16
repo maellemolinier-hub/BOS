@@ -1,26 +1,32 @@
-# CAPIA — Grille par agent (16/12/2026)
+# CAPIA — Grille des 6 agents prioritaires (mise à jour 16/12/2026, 11 h 20 UTC)
 
-> Niveaux : **S** = simulation (brouillon, données fictives) · **A** = application avec le vrai compte · **M** = mise en service (aucun agent n'y est encore).
+> Niveaux : **S** = simulation (brouillon, données fictives) · **A** = application avec le vrai compte · **M** = mise en service (aucun agent n'y est).
 > Rien n'est activé : aucun envoi, aucune publication, aucune écriture HubSpot.
+> Source : relecture du code Lovable `46c362c` (lecture seule) et rapports de Dot. **Claude n'a exécuté aucun test.**
 
-## Ordre des vérifications (avant toute mise en service)
-1. Finir le 4b réel : validation de TEST-COM-01, refus de l'envoi après validation, refus hors session.
-2. Aligner le tarif du Pack Digitalisation : site public, assistant du site et modèles de Plume.
-3. Revue agent par agent (tableau ci-dessous) : Maëlle valide la 1re mission de chaque agent.
-4. Liste de contrôle avant publication, puis estimation de Dot, puis go de Maëlle.
+## Repère commun (consigne de Maëlle)
+Apporter des solutions et des informations au cœur de cible (artisans, commerçants, indépendants, restaurateurs), sans le polluer par de la pub.
+Question de Sentinelle sur chaque livrable : **« Est-ce utile même si la personne n'achète rien ? »** (relecture manuelle, sans passe Lovable). 80/20 = repère éditorial, pas un quota.
 
 ## Grille
 
-| Agent | Fonction testée | Preuve | Niveau | Limite avant mise en service | 1re mission proposée |
-|---|---|---|---|---|---|
-| **BOSS 01** | Coordonne et attribue chaque étape | Cas 1 et 2 : relais une seule fois, sans validation intermédiaire | S | Ne dépense ni ne s'engage ; ne lève pas un blocage de Sentinelle | Coordonner la 1re mission Lila → Plume (post « Pack Digitalisation ») |
-| **Sentinelle 02** | Contrôle, verdict, blocage | Cas 4a, 4c : blocage + alerte ; 13/13 et 8/8 points ; 4b réel : connexion OK | S + A partiel | 4b réel à finir (envoi refusé après validation, refus hors session) | Contrôler chaque livrable avant Maëlle, sans exception |
-| **Sol 03** | Dédoublonnage d'un lot | Cas 2 : doublon retiré avec motif | S | Données fictives seulement ; pas d'import réel sans accord sur la source | Dédoublonner un lot réel de 10 prospects fourni par Maëlle (lecture seule, pas de HubSpot) |
-| **Hugo 06** | Qualifie, prépare la fiche et le brouillon | Cas 2 : 1 fiche, 2 exclusions motivées ; cas 4c : refuse d'écrire dans HubSpot | S | N'envoie jamais sans Maëlle ; HubSpot en lecture seule | Préparer 3 fiches à partir du lot de Sol, brouillons « NON ENVOYÉ » |
-| **Lila 12** | Angle, accroche, CTA ; demande les infos manquantes | Cas 1 : ordre Lila → Plume correct ; cas 3 : 5 questions, rien d'inventé | S | Ne publie pas | Proposer l'angle LinkedIn du Pack Digitalisation au nouveau tarif |
-| **Plume 13** | Rédige le post | Cas 1 : 91 mots, aucun chiffre inventé | S (modèle local, **pas d'IA**) | ⚠️ Prix du modèle obsolète (990 € + 59 €/mois) ; génération par IA non testée (essai B) ; ne publie pas | Rédiger le post à partir de l'angle de Lila, au nouveau tarif, puis revue Sentinelle |
+| Agent | Attribution | Réellement utilisable aujourd'hui | Reste en simulation | 1re mission utile | Outil strictement nécessaire | Conditions de réussite | Alertes |
+|---|---|---|---|---|---|---|---|
+| **BOSS 01** | Coordonne, attribue, suit le dossier | Circuit dans l'onglet Équipe (compte de Maëlle) | Coordination = logique locale, pas d'IA ; missions stockées dans le navigateur | Lancer INT-COM-02 : Lila → Plume (pilote) → Sentinelle → Maëlle | Onglet Équipe CAPIA 360° | Chaque étape relayée une fois, verdict Sentinelle visible, rien ne sort | Ne dépense rien, ne lève pas un blocage de Sentinelle |
+| **Sentinelle 02** | Contrôle et verdict avant Maëlle | Contrôle automatique des nouveaux tarifs sur le chemin pilote (`PILOT_OFFER_FACTS`, ancien tarif = critique) | 4b réel pas fini : validation TEST-COM-01, refus d'envoi, refus hors session | Contrôler le texte d'INT-COM-02 + critère « utile sans achat » en relecture manuelle | Aucun nouvel outil | Verdict reçu, 0 ancien tarif, 0 promesse, 0 lien, mention « à confirmer » | Bloque toute diffusion tant que le site affiche 990 € |
+| **Sol 03** | Repère des entreprises qui ont un besoin visible (signaux sur réseaux et Google) | Rien en réel | Dédoublonnage d'un lot fictif | Lot fictif de 10 entreprises : repérer les signaux de besoin (pas de site, fiche Google incomplète, avis sans réponse) | Aucun aujourd'hui ; plus tard sources publiques, en lecture | Doublons retirés avec motif ; aucune donnée personnelle inventée | Pas d'achat de fichier, pas de scraping massif, pas d'import réel sans accord |
+| **Hugo 06** | Qualifie et prépare une approche utile | Rien en réel | 3 fiches privées sur le lot fictif | 3 fiches : constat utile offert (« votre fiche n'a pas d'horaires ») + brouillon « NON ENVOYÉ » | Aucun ; HubSpot plus tard en lecture seule | Le message apporte une info utile avant toute offre | Jamais d'envoi, jamais d'écriture HubSpot sans Maëlle |
+| **Lila 12** | Angle, accroche, canal ; demande les infos manquantes | Proposition d'angle (modèle local) transmise au pilote, sans montant | Pas d'IA propre | Angle INT-COM-02, puis angles « conseil » par cible (ex. erreurs Google Maps) | Aucun | Angle centré sur un problème concret de la cible | Ne publie pas |
+| **Plume 13** | Rédige | **Un seul essai IA réel**, prêt : drapeau ON, réservation atomique (une fois, pour toujours), nouveaux tarifs (`46c362c`) | Tout autre texte = modèle local | INT-COM-02, déclenché par Maëlle seule, depuis sa session | Modèle IA Lovable (≈ 0,01 crédit) | Texte terminé, contrôles Sentinelle au vert, essai consommé = 1 | Résultat non publiable avant mise à jour du site ; pas de 2e essai |
 
-## Points d'attention
-- **Tarif :** les modèles de Plume utilisent encore 990 € + 59 €/mois. Le Pack Digitalisation passe à 1 000 € (500 + 500) + 99 €/mois × 12 (décision de Maëlle, 16/12). À corriger avant toute mission.
-- **Plume IA :** l'essai par IA (essai B) reste à faire. Il demande une estimation de crédits et l'accord de Maëlle.
-- **Aucun agent n'est en mise en service.** Chaque 1re mission reste un brouillon, validé par Maëlle.
+## Hors des 6 (missions suivantes, pas aujourd'hui)
+Nova 11 (indexation ≠ positions organiques), Camille 10 + Alba 20 (Google Maps, avis), Lina 17 (visuels). Aucun connecteur ni audit lancé aujourd'hui (accord Dot × Claude).
+
+## Ce qui bloque une diffusion (pas la mission interne)
+1. Site public encore à 990 € + 59 €/mois.
+2. Fiches V1.1 des 31 agents et assistant du site (`assistant-drafts.server.ts`) encore à 990 €.
+3. 4b réel à finir.
+4. « 500 minutes incluses » (CAPIA Resto) absent de la page publique : à confirmer par Maëlle.
+
+## Crédits Lovable du jour (rapports de Dot)
+3,2 + 0,4 + 3,2 + 7,7 + 7 + 10,3 = **31,8 crédits**. Dernière passe : 10,3 pour une estimation de 2 à 5 (dépassement).
