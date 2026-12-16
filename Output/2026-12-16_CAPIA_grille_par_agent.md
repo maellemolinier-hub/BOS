@@ -30,3 +30,11 @@ Nova 11 (indexation ≠ positions organiques), Camille 10 + Alba 20 (Google Maps
 
 ## Crédits Lovable du jour (rapports de Dot)
 3,2 + 0,4 + 3,2 + 7,7 + 7 + 10,3 = **31,8 crédits**. Dernière passe : 10,3 pour une estimation de 2 à 5 (dépassement).
+
+---
+## Mise à jour 16/12 ~12 h UTC
+- **Rôles inversés (décision de Maëlle, ~11 h 45 UTC)** : Claude construit dans Lovable ; Dot relit et contrôle ; Maëlle décide.
+- **CAPIA = assistante de prospection (entrant + sortant), BOSS attribue** (correction de Maëlle). La fiche V1.1 16-CAPIA (« accueil », Écho = prospection sortante) n'est pas encore alignée.
+- Cible n°1 : restaurateurs. Réseau : Facebook.
+- Crédits Lovable cumulés avant passe 1 prospection : **38,7**. Passe 1 lancée à 11 h 57 UTC, estimation 6–12.
+- Passe 1 : `/diagnostic` (formulaire public fermé par défaut) + `/app/prospection` (Entrants / Sortants, copie manuelle, aucun envoi). Niveau : construit en application, **pas encore testé ni mis en service** (publication = go séparé de Maëlle).
