@@ -286,3 +286,14 @@ Suite Lovable : 374 tests réussis, selon Dot. Ce sont les tests de Lovable, pas
 | Raccordement de Plume | 10,7 |
 | Préparation de /test-4b (accord de Maëlle confirmé le 16/12) | 8 |
 | **Total** | **22,7** |
+
+### Point 16/12 — 4b avec vrai compte : BLOQUÉ (cause identifiée en partie)
+
+| Constat | Preuve | Niveau |
+|---|---|---|
+| Compte de Maëlle créé dans capia-brouillon-test, inscriptions fermées, adresse de retour réglée | Journaux Supabase 08:38–08:45 UTC | Réglage fait |
+| Clic sur « Recevoir mon lien » : aucune demande arrivée chez Supabase | Journaux Supabase vides après 08:48 UTC | — |
+| Page /test-4b : « Accès non activé… personne ne peut entrer » | Capture de Maëlle | Page fermée par défaut (sécurité OK) |
+| Code principal du projet : ni la page, ni les noms des deux réglages | Recherche en lecture seule, 16/12 | La page n'existe que dans le brouillon |
+
+Inconnue : comment la page du brouillon lit ses deux réglages. Les « Secrets » du projet Lovable servent d'habitude aux fonctions côté serveur, pas à la page elle-même → question posée à Dot. Rien n'a été modifié par Claude.
