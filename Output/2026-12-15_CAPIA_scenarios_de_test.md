@@ -331,3 +331,10 @@ Statut 4b global : EN COURS (pas encore TESTÉ ET VALIDÉ). Rien publié, rien e
 - Passe 2 : Plume en génération réelle, 1 brief interne, plafonné, brouillon → Sentinelle → Maëlle, zéro action externe, drapeau réversible.
 - Une 3e passe demanderait un nouvel accord. Aucune publication.
 - Accès dashboard : aperçu privé avec le compte CAPIA 360° de Maëlle (Équipe et Direction redirigent vers /auth sans session).
+
+### 16/12 — 11 h 40 — Nettoyage démo b695fd0 : PARTIEL
+- Fait : Accueil (app.index) et CRM (app.crm). Niveau : test simulé par Dot (27/27).
+- Pas encore fait : Devis, E-mails, Agenda, Appels, Alertes importent encore des données démo (lecture du code).
+- Checklist pré-publication #4 : ⏳ partiel (2 routes sur 7).
+- Patch proposé « brief libre Plume » : Output/2026-12-16_CAPIA_patch_plume_brief_libre.md. C'est une PROPOSITION, rien n'est appliqué.
+- Bloquant prix : les règles IA de Plume imposent encore 990 € + 59 €/mois.
