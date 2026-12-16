@@ -297,3 +297,5 @@ Suite Lovable : 374 tests réussis, selon Dot. Ce sont les tests de Lovable, pas
 | Code principal du projet : ni la page, ni les noms des deux réglages | Recherche en lecture seule, 16/12 | La page n'existe que dans le brouillon |
 
 Inconnue : comment la page du brouillon lit ses deux réglages. Les « Secrets » du projet Lovable servent d'habitude aux fonctions côté serveur, pas à la page elle-même → question posée à Dot. Rien n'a été modifié par Claude.
+
+**16/12, 10 h 07 —** Dot propose une passe ciblée sur le brouillon pour débloquer 4b : 4 à 8 crédits (estimation). **Maëlle accepte, plafond 8 crédits.** Accord transmis dans Notion, avec le même périmètre (brouillon seul, Secrets laissés en place). 4b reste BLOQUÉ jusqu'aux preuves de Dot.
