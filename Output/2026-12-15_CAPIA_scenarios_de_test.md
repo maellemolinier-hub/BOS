@@ -310,3 +310,18 @@ Inconnue : comment la page du brouillon lit ses deux réglages. Les « Secrets �
 - Vérification de Claude (lecture seule) : `TEST_4B_REDIRECT` est la seule URL d'aperçu en dur dans le code. Aucun autre contrôle d'hôte à adapter.
 - Correction recommandée : 1) ajouter l'URL exacte de l'aperçu principal /test-4b dans Supabase (0 crédit) ; 2) une passe Lovable sur cette seule ligne (1 à 3 crédits, **accord de Maëlle requis**) ; 3) Maëlle clique ; 4) retrait de l'ancienne URL.
 - Statut 4b : BLOQUÉ (redirection obsolète). Niveau : application, pas mise en service.
+
+### 16/12 — 11 h 20 : 4b avec vrai compte, connexion RÉUSSIE (partiel)
+- Correction de la redirection faite par Dot (commit 3a58cf6, 0,4 crédit, 17/17 simulations au vert). Plan validé directement par Maëlle auprès de Dot.
+- Journaux Supabase (lecture seule, Claude) : 10:13 UTC, ancien lien → refusé/410 ; 10:14:07, nouvelle demande /otp (200) vers l'aperçu principal ; **10:14:17, connexion réussie du compte unique** ; 10:14–10:15, réouvertures du lien refusées (lien à usage unique ; adresses Google = analyse des liens par la messagerie).
+- Maëlle voit « Espace privé », TEST-COM-01 et Plume.
+
+| Volet 4b | Niveau | Statut |
+|---|---|---|
+| Lien reçu + connexion | application (réel) | ✅ TESTÉ |
+| Lien à usage unique | application (réel) | ✅ TESTÉ |
+| Validation du dossier fictif | application | ⏳ à faire par Maëlle |
+| Envoi refusé après validation | simulation seulement | ⏳ à observer |
+| Refus hors session | simulation seulement | ⏳ à observer |
+
+Statut 4b global : EN COURS (pas encore TESTÉ ET VALIDÉ). Rien publié, rien envoyé hors lien de connexion.
