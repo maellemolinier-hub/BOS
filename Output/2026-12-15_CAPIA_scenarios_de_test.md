@@ -267,3 +267,22 @@ Suite Lovable : 374 tests réussis, selon Dot. Ce sont les tests de Lovable, pas
 | Estimation des 2 générations, une fois l'accès prêt | 0,01 crédit IA (hors travail sur la connexion) |
 
 **Nouveau bloquant :** la connexion qui vérifie l'e-mail conditionne désormais le cas 1 IA, l'essai B et le test 4b. Son coût n'est pas encore estimé.
+
+---
+
+## Étape 1 — Connexion privée pour le test 4b (point au 16/12)
+- Projet Supabase `capia-brouillon-test` : créé et actif (vérifié par Claude en lecture seule). Les 3 autres projets sont toujours en pause, au forfait gratuit.
+- Page /test-4b : présente dans le brouillon. Elle reste verrouillée tant qu'il manque 2 paramètres (rapporté par Dot).
+- Revue de Claude déposée dans Notion (« CAPIA · Coordination Dot × Claude », commentaire « Claude – Étape 1 »). Elle recommande :
+  - de mettre l'URL et la clé publique dans le code du brouillon, sans toucher aux secrets partagés de Lovable ;
+  - d'activer le lien magique, un compte unique, la désactivation des inscriptions et une règle RLS côté serveur dans Supabase ;
+  - de faire 6 vérifications avant le test réel.
+- **Test 4b : toujours non validé avec le compte réel.**
+
+**Coûts Lovable à date :**
+| Poste | Crédits |
+|---|---|
+| Essai de rédaction IA | 4 |
+| Raccordement de Plume | 10,7 |
+| Préparation de /test-4b (accord de Maëlle confirmé le 16/12) | 8 |
+| **Total** | **22,7** |
