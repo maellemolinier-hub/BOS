@@ -303,3 +303,10 @@ Inconnue : comment la page du brouillon lit ses deux réglages. Les « Secrets �
 **16/12, 10 h 42 —** Lovable ne permet pas de bloquer la dépense à 8 crédits (première alerte à 20). Maëlle choisit l'option A : elle accepte un dépassement possible, pour **une seule passe** ciblée (diagnostic de présence des réglages + correction si besoin). Une deuxième passe redemanderait son accord. Transmis à Dot dans Notion.
 
 **16/12, 10 h 55 — Résultat de la passe unique (Dot) :** 3,2 crédits Lovable. Les deux réglages sont bien vus par le serveur (oui/oui). La page affiche maintenant « Recevoir mon lien de connexion » au lieu de « Accès non activé ». Aucun fichier modifié ; brouillon d3ada48 et projet principal inchangés ; aucun lien envoyé. **Coût cumulé Lovable : 25,9 crédits.** 4b : en attente du test réel de Maëlle (lien reçu, connexion, refus une fois déconnectée).
+
+### 16/12 — 11 h 10 : fusion dans main, 4b toujours BLOQUÉ
+- Fusion du brouillon dans main (d3ada48) faite par Dot à 11 h 00, à la demande directe de Maëlle. Pas de publication.
+- L'aperçu de l'ex-brouillon renvoie 410. Le code redirige encore le lien e-mail vers cet ancien aperçu. **Ne pas utiliser l'ancien lien.**
+- Vérification de Claude (lecture seule) : `TEST_4B_REDIRECT` est la seule URL d'aperçu en dur dans le code. Aucun autre contrôle d'hôte à adapter.
+- Correction recommandée : 1) ajouter l'URL exacte de l'aperçu principal /test-4b dans Supabase (0 crédit) ; 2) une passe Lovable sur cette seule ligne (1 à 3 crédits, **accord de Maëlle requis**) ; 3) Maëlle clique ; 4) retrait de l'ancienne URL.
+- Statut 4b : BLOQUÉ (redirection obsolète). Niveau : application, pas mise en service.
