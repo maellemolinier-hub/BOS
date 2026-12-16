@@ -325,3 +325,9 @@ Inconnue : comment la page du brouillon lit ses deux réglages. Les « Secrets �
 | Refus hors session | simulation seulement | ⏳ à observer |
 
 Statut 4b global : EN COURS (pas encore TESTÉ ET VALIDÉ). Rien publié, rien envoyé hors lien de connexion.
+
+### 16/12 — 11 h 40 : GO de Maëlle pour deux passes Lovable (sans plafond fixé)
+- Passe 1 : retirer l'affichage fictif par défaut de 7 routes (« Aucune donnée — non raccordé »).
+- Passe 2 : Plume en génération réelle, 1 brief interne, plafonné, brouillon → Sentinelle → Maëlle, zéro action externe, drapeau réversible.
+- Une 3e passe demanderait un nouvel accord. Aucune publication.
+- Accès dashboard : aperçu privé avec le compte CAPIA 360° de Maëlle (Équipe et Direction redirigent vers /auth sans session).
